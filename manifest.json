@@ -1,0 +1,15 @@
+{
+  "id": "com.simplyterm.hello-world",
+  "name": "Hello World",
+  "version": "1.0.0",
+  "api_version": "1.0.0",
+  "description": "A simple example plugin that greets you on load and adds a status bar item",
+  "author": "SimplyTerm",
+  "homepage": "https://github.com/arediss/simplyterm-plugin-hello",
+  "repository": "https://github.com/arediss/simplyterm-plugin-hello",
+  "license": "MIT",
+  "category": "tools",
+  "keywords": ["example", "hello", "starter"],
+  "permissions": ["ui_notifications", "ui_commands"],
+  "main": "index.js"
+}
