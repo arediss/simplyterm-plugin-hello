@@ -1,5 +1,5 @@
 /**
- * Hello World - SimplyTerm Example Plugin v1.1.0
+ * Hello World - SimplyTerm Example Plugin v1.1.1
  *
  * Demonstrates:
  * - Plugin lifecycle (onLoad / onUnload)
@@ -14,7 +14,7 @@ window.SimplyTermPlugins = window.SimplyTermPlugins || {};
 window.SimplyTermPlugins["com.simplyterm.hello-world"] = {
   init(api) {
     // Show a welcome notification
-    api.showNotification("Hello World v1.1.0 loaded!", "success");
+    api.showNotification("Hello World v1.1.1 loaded!", "success");
 
     // Add a status bar item showing active session count
     const sessions = api.getSessions ? api.getSessions() : [];
@@ -38,7 +38,7 @@ window.SimplyTermPlugins["com.simplyterm.hello-world"] = {
       id: "hello-world.greet",
       title: "Hello: Say Hello",
       handler: () => {
-        api.showNotification("Hello from SimplyTerm! v1.1.0", "info");
+        api.showNotification("Hello from SimplyTerm! v1.1.1", "info");
       },
     });
 
